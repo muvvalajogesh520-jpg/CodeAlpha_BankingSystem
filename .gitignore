@@ -1,0 +1,4 @@
+build/
+*.exe
+*.o
+bank_account.txt
